@@ -1,4 +1,4 @@
-# Welcome to the Secure Smart Sync Wiki
+### Welcome to the Secure Smart Sync Wiki
 
 This wiki exists to provide a deeper understanding of Secure Smart Sync as a project and ecosystem.
 
@@ -9,7 +9,7 @@ For deeper technical understanding of the plugin’s internal engineering system
 
 This wiki only acts as a long-term record of the project’s evolution while providing broader context and a detailed overview of Secure Smart Sync as a whole.
 
-# What is Secure Smart Sync?
+#### What is Secure Smart Sync?
 
 Secure Smart Sync (SSS) is an open-source, privacy-focused Obsidian plugin that allows users to sync their vault across devices using cloud infrastructure they control.
 
@@ -17,9 +17,7 @@ Instead of relying on centralized platforms to store your notes, SSS uses your o
 
 The philosophy behind Secure Smart Sync is simple: your notes should belong to you. Not to a platform, not to a subscription service, and not to an ecosystem designed to make leaving difficult.
 
----
-
-# Why was it created?
+#### Why was it created?
 
 Secure Smart Sync was not built in a single attempt.
 
@@ -37,9 +35,9 @@ Secure Smart Sync was built as a response to those tradeoffs.
 
 The goal was to create a syncing system that feels seamless in daily use while preserving privacy, ownership, and long-term reliability.
 
----
 
-# How Secure Smart Sync Works
+
+#### How Secure Smart Sync Works
 
 Secure Smart Sync uses your Cloudflare R2 credentials to create a centralized storage space in the cloud that you control.
 
